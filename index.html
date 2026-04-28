@@ -1,0 +1,1720 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Т-Спорт — презентация продукта</title>
+    <meta name="description" content="Т-Спорт — мобильное приложение для здоровья: тренировки, питание, статьи и кэшбэк в экосистеме Т-Банка." />
+
+    <!-- Open Graph / Telegram / Slack previews -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:title"       content="Т-Спорт — инвестиционная презентация" />
+    <meta property="og:description" content="Мобильное приложение для здоровья: персональные тренировки, питание и экспертные статьи с кэшбэком до 10% в экосистеме Т-Банка." />
+    <meta property="og:image"       content="./logo-tsport.png" />
+    <meta name="twitter:card"       content="summary" />
+    <meta name="twitter:title"      content="Т-Спорт — инвестиционная презентация" />
+    <meta name="twitter:description" content="Мобильное приложение для здоровья в экосистеме Т-Банка." />
+    <meta name="twitter:image"      content="./logo-tsport.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;700;900&display=swap" rel="stylesheet" />
+
+    <!-- Mermaid deferred — не блокирует рендер -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js" defer></script>
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#content">Перейти к содержанию</a>
+
+    <header class="topbar" role="banner">
+      <div class="topbar__inner">
+        <div class="brand">
+          <div class="brand__mark">
+            <img src="./logo-header.png" alt="Т-Спорт" class="brand__logo" />
+          </div>
+          <div class="brand__text">
+            <div class="brand__title">Т-Спорт</div>
+            <div class="brand__subtitle">Сайт‑презентация для инвесторов</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Навигация по разделам">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+            <span>Разделы</span>
+            <span class="nav__toggle-icon">▾</span>
+          </button>
+          <div class="nav__menu" id="navMenu">
+            <a class="nav__link" href="#pitch"><span lang="en">Pitch</span></a>
+            <a class="nav__link" href="#problem">Проблема</a>
+            <a class="nav__link" href="#solution">Решение</a>
+            <a class="nav__link" href="#audience">Аудитория</a>
+            <a class="nav__link" href="#stories"><span lang="en">User Stories</span></a>
+            <a class="nav__link" href="#process">Процесс</a>
+            <a class="nav__link" href="#reqs">Требования</a>
+            <a class="nav__link" href="#kpi"><span lang="en">KPI</span></a>
+            <a class="nav__link" href="#roadmap"><span lang="en">Roadmap</span></a>
+            <a class="nav__link" href="#risks">Риски</a>
+            <a class="nav__link" href="#competitors">Аналоги</a>
+            <a class="nav__link" href="#journey"><span lang="en">User Journey</span></a>
+            <a class="nav__link" href="#story">Пример</a>
+            <a class="nav__link" href="#conclusion">Заключение</a>
+          </div>
+        </nav>
+
+        <div class="actions">
+          <span class="section-counter" id="sectionCounter" aria-live="polite" aria-label="Текущий раздел">1 / 14</span>
+          <button class="btn--theme" type="button" id="themeToggle" aria-label="Переключить тему" title="Переключить тему">
+            <span class="icon-sun">☀️</span>
+            <span class="icon-moon">🌙</span>
+          </button>
+          <button class="btn btn--ghost" type="button" id="presentationToggle" aria-pressed="false">
+            Режим презентации
+          </button>
+          <button class="btn" type="button" id="exportPdfButton">
+            Скачать PDF
+          </button>
+        </div>
+      </div>
+      <div class="progress" aria-hidden="true">
+        <div class="progress__bar" id="progressBar"></div>
+      </div>
+    </header>
+
+    <nav class="side-nav" aria-label="Содержание">
+      <div class="side-nav__title">Содержание</div>
+      <div class="side-nav__list">
+        <a class="side-nav__link" href="#pitch">Pitch</a>
+        <a class="side-nav__link" href="#problem">Проблема</a>
+        <a class="side-nav__link" href="#solution">Решение</a>
+        <a class="side-nav__link" href="#audience">Аудитория</a>
+        <a class="side-nav__link" href="#stories">User Stories</a>
+        <a class="side-nav__link" href="#process">Процесс</a>
+        <a class="side-nav__link" href="#reqs">Требования</a>
+        <a class="side-nav__link" href="#kpi">KPI</a>
+        <a class="side-nav__link" href="#roadmap">Roadmap</a>
+        <a class="side-nav__link" href="#risks">Риски</a>
+        <a class="side-nav__link" href="#competitors">Аналоги</a>
+        <a class="side-nav__link" href="#journey">User Journey</a>
+        <a class="side-nav__link" href="#story">Пример</a>
+        <a class="side-nav__link" href="#conclusion">Заключение</a>
+      </div>
+    </nav>
+
+    <main id="content" class="page" role="main">
+      <section class="hero slide" id="pitch" data-slide-title="Pitch">
+        <div class="hero__inner">
+
+          <div class="hero__eyebrow">Продукт · Здоровье · Экосистема Т-Банка</div>
+
+          <div class="hero__app-icon">
+            <img src="./logo-tsport.png" alt="Т‑Спорт — иконка приложения" />
+          </div>
+
+          <h1 class="hero__title">Т‑<mark>Спорт</mark></h1>
+
+          <p class="hero__lead">
+            Мобильное приложение для здоровья: <b>персональные тренировки</b>,
+            <b>питание</b> и <b>экспертные статьи</b> — плюс кэшбэк до <b>10%</b> за спортивные товары и
+            услуги в партнёрской сети Т-Банка.
+          </p>
+
+          <div class="hero__kpi-strip">
+            <div class="hero__kpi-item">
+              <div class="hero__kpi-value">51,8 млн</div>
+              <div class="hero__kpi-label">клиентов экосистемы Т</div>
+            </div>
+            <div class="hero__kpi-item">
+              <div class="hero__kpi-value">33,5 млн</div>
+              <div class="hero__kpi-label">активных пользователей</div>
+            </div>
+            <div class="hero__kpi-item">
+              <div class="hero__kpi-value">5,6 трлн ₽</div>
+              <div class="hero__kpi-label">объём покупок (янв–июль 2025)</div>
+            </div>
+          </div>
+
+          <p class="hero__owner">
+            CPO Т‑Спорт — <b>Костов Артём</b> · Telegram:
+            <a href="https://t.me/artem_kostov" target="_blank" rel="noopener noreferrer">@artem_kostov</a>
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#solution">Смотреть презентацию →</a>
+            <a class="btn" href="#kpi">KPI и метрики</a>
+          </div>
+
+          <div class="hint" aria-hidden="true">
+            Подсказка: в режиме презентации используйте клавиши ↑/↓ или PgUp/PgDn
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section slide" id="problem" data-slide-title="Проблема">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">01 / Проблема</div></div>
+          <h2>Проблема</h2>
+          <div class="grid grid--2">
+            <div class="panel">
+              <h3>Боли пользователей</h3>
+              <ul class="list">
+                <li><b>Фрагментация</b>: разные приложения для тренировок, питания и контента.</li>
+                <li><b>Слабая персонализация</b>: шаблоны не учитывают цели, уровень, ограничения.</li>
+                <li><b>Мотивация</b>: мало напоминаний, нет понятного прогресса и «наград».</li>
+                <li><b>Цена</b>: тренер/диетолог — дорого, выгодные предложения разрознены.</li>
+                <li><b>Доверие</b>: трудно найти качественную и непротиворечивую информацию.</li>
+              </ul>
+            </div>
+            <div class="panel panel--accent">
+              <h3>Почему это важно для банка</h3>
+              <ul class="list">
+                <li><b>Рост ежедневных точек контакта</b> (тренировка/питание/контент).</li>
+                <li><b>Новый канал монетизации</b> через партнерские покупки и комиссии.</li>
+                <li><b>Удержание</b> через привычку и пользу (health utility).</li>
+                <li><b>Бренд‑эффект</b>: банк как партнер здорового образа жизни.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section slide" id="solution" data-slide-title="Решение">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">02 / Решение</div></div>
+          <h2>Цель проекта и стратегические эффекты</h2>
+          
+          <div class="panel panel--wide">
+            <h3>Цель проекта</h3>
+            <p>Разработка мобильного приложения Т-Спорт для увеличения пользовательской активности и монетизации через предложение релевантных спортивных сервисов, товаров и услуг с кэшбэком до 10%.</p>
+            <p class="muted">По результатам пользовательских исследований выявлена потребность в едином инструменте для управления здоровьем: персональные программы тренировок, планы питания, отслеживание прогресса и доступ к экспертной информации о здоровье. Интеграция данного функционала в банковское приложение создаст дополнительные точки контакта с пользователем и возможности для cross-selling банковских продуктов.</p>
+          </div>
+          
+          <div class="panel panel--accent" class="mt-16">
+            <h3>Интеграция даст нам:</h3>
+            <ul class="list">
+              <li>Увеличение пользовательской активности и вовлечённости</li>
+              <li>Создание новых точек контакта с клиентом</li>
+              <li>Монетизацию через предложение релевантных спортивных сервисов и товаров</li>
+              <li>Повышение лояльности через начисление кэшбэка</li>
+              <li>Формирование здорового образа жизни как части бренда Т-Банка</li>
+            </ul>
+          </div>
+          
+          <div class="cards cards--3" class="mt-16">
+            <div class="card">
+              <h3>Стратегический эффект</h3>
+              <p>Позиционирование банка как партнера в здоровом образе жизни клиента.</p>
+            </div>
+            <div class="card">
+              <h3>Тактический эффект</h3>
+              <p>Удержание пользователей и рост ARPU через спортивные категории.</p>
+            </div>
+            <div class="card">
+              <h3>Операционный эффект</h3>
+              <p>Рост продаж спортивных товаров и услуг через партнеров банка.</p>
+            </div>
+          </div>
+          
+          <h2 class="mt-32">Решение</h2>
+          <p class="muted">
+            Единая платформа, которая дает ценность пользователю «здесь и сейчас» и масштабируемую
+            модель монетизации для экосистемы.
+          </p>
+
+          <div class="cards cards--3">
+            <div class="card card--feature">
+              <div class="card__icon">🏋️</div>
+              <h3>Тренировки</h3>
+              <p>Персональные программы, выполнение тренировки, история и прогресс.</p>
+              <div class="badge-row">
+                <span class="badge">ИИ‑подбор</span>
+                <span class="badge">Видео‑техника</span>
+                <span class="badge">Прогрессия</span>
+              </div>
+            </div>
+            <div class="card card--feature">
+              <div class="card__icon">🍽️</div>
+              <h3>Питание</h3>
+              <p>План питания, рецепты, подсчёт калорий/БЖУ, список покупок.</p>
+              <div class="badge-row">
+                <span class="badge">Рецепты</span>
+                <span class="badge">Штрих‑код</span>
+                <span class="badge">Список покупок</span>
+              </div>
+            </div>
+            <div class="card card--feature">
+              <div class="card__icon">📚</div>
+              <h3>Контент</h3>
+              <p>Экспертные статьи и рекомендации под цели, программу и прогресс.</p>
+              <div class="badge-row">
+                <span class="badge">Категории</span>
+                <span class="badge">Рекомендации</span>
+                <span class="badge">Избранное</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel panel--wide">
+            <h3>Монетизация</h3>
+            <div class="grid grid--3">
+              <div class="metric">
+                <div class="metric__title">Комиссия партнеров</div>
+                <div class="metric__value">15–20%</div>
+                <div class="metric__hint">от суммы транзакций</div>
+              </div>
+              <div class="metric">
+                <div class="metric__title">Кэшбэк пользователю</div>
+                <div class="metric__value">до 10%</div>
+                <div class="metric__hint">в спортивных категориях</div>
+              </div>
+              <div class="metric">
+                <div class="metric__title">Маржа банка</div>
+                <div class="metric__value">5–10%</div>
+                <div class="metric__hint">в зависимости от партнера</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section slide" id="audience" data-slide-title="Аудитория">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">03 / Аудитория</div></div>
+          <h2>Целевая аудитория</h2>
+
+          <div class="cards cards--3" class="mt-24">
+
+            <!-- ── Active User ── -->
+            <div class="persona-card">
+              <div class="persona-header">
+                <div class="persona-avatar">
+                  <img src="./avatar-active.png" alt="Active User — портрет" />
+                </div>
+                <div class="persona-meta">
+                  <div class="persona-name">Active User</div>
+                  <div class="persona-name-ru">Активный пользователь</div>
+                  <div class="persona-demo">
+                    <b>25–45 лет</b> · 100–300k ₽/мес<br>
+                    Высшее образование · Мегаполисы
+                  </div>
+                </div>
+              </div>
+              <div class="persona-body">
+                <h4>Цели и задачи</h4>
+                <ul class="list">
+                  <li>Тренировки с прогрессией нагрузки</li>
+                  <li>Контроль питания и калорийности</li>
+                  <li>Отслеживание прогресса и достижений</li>
+                  <li>Экспертные советы по тренировкам</li>
+                  <li>Экономия через кэшбэк на спортивные товары</li>
+                </ul>
+                <div class="persona-divider"></div>
+                <h4>Pain Points</h4>
+                <div class="persona-tags">
+                  <span class="persona-tag">Много приложений</span>
+                  <span class="persona-tag">Нет персонализации</span>
+                  <span class="persona-tag">Дорогой тренер</span>
+                  <span class="persona-tag">Низкое качество инфо</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Casual User ── -->
+            <div class="persona-card">
+              <div class="persona-header">
+                <div class="persona-avatar">
+                  <img src="./avatar-casual.png" alt="Casual User — портрет" />
+                </div>
+                <div class="persona-meta">
+                  <div class="persona-name">Casual User</div>
+                  <div class="persona-name-ru">Начинающий</div>
+                  <div class="persona-demo">
+                    <b>20–40 лет</b> · 50–150k ₽/мес<br>
+                    Студент / офис · Средние города
+                  </div>
+                </div>
+              </div>
+              <div class="persona-body">
+                <h4>Цели и задачи</h4>
+                <ul class="list">
+                  <li>Начать вести здоровый образ жизни</li>
+                  <li>Простая программа тренировок дома/в зале</li>
+                  <li>Основы правильного питания</li>
+                  <li>Мотивация и поддержка</li>
+                  <li>Сэкономить на первом абонементе</li>
+                </ul>
+                <div class="persona-divider"></div>
+                <h4>Pain Points</h4>
+                <div class="persona-tags">
+                  <span class="persona-tag">Не знает с чего начать</span>
+                  <span class="persona-tag">Страх травмы</span>
+                  <span class="persona-tag">Нет питания</span>
+                  <span class="persona-tag">Нет мотивации</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Health-Conscious ── -->
+            <div class="persona-card">
+              <div class="persona-header">
+                <div class="persona-avatar">
+                  <img src="./avatar-health.png" alt="Health-Conscious — портрет" />
+                </div>
+                <div class="persona-meta">
+                  <div class="persona-name">Health-Conscious</div>
+                  <div class="persona-name-ru">Здоровье-ориентированный</div>
+                  <div class="persona-demo">
+                    <b>30–55 лет</b> · 150–400k ₽/мес<br>
+                    Семья · Забота о здоровье · Мегаполисы
+                  </div>
+                </div>
+              </div>
+              <div class="persona-body">
+                <h4>Цели и задачи</h4>
+                <ul class="list">
+                  <li>Поддержание здоровья и профилактика</li>
+                  <li>Экспертная информация о здоровье</li>
+                  <li>Планирование семейного питания</li>
+                  <li>Контроль медицинских показателей</li>
+                  <li>Интеграция с медицинскими сервисами</li>
+                </ul>
+                <div class="persona-divider"></div>
+                <h4>Pain Points</h4>
+                <div class="persona-tags">
+                  <span class="persona-tag">Нужна достоверность</span>
+                  <span class="persona-tag">Сложный трекинг</span>
+                  <span class="persona-tag">Нет интеграций</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="section slide" id="stories" data-slide-title="User stories">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">04 / User stories</div></div>
+          <h2>User stories (эпики)</h2>
+          <div class="accordion" data-accordion>
+            <details open>
+              <summary>Epic 1: Управление тренировками</summary>
+              <div class="story-block">
+                <h4>Создание персональной программы тренировок</h4>
+                <p><i>Как пользователь, я хочу получить персональную программу тренировок на основе моих целей, уровня подготовки и доступного оборудования, чтобы эффективно тренироваться.</i></p>
+                <ul class="list">
+                  <li>Пользователь может указать свои цели (похудение, набор массы, выносливость, сила)</li>
+                  <li>Пользователь может выбрать уровень подготовки (новичок, средний, продвинутый)</li>
+                  <li>Пользователь может указать доступное оборудование (дома, в зале, без оборудования)</li>
+                  <li>Пользователь может выбрать предпочтительные дни и время тренировок</li>
+                  <li>Система генерирует персональную программу с упражнениями, подходами и повторениями</li>
+                  <li>Система предлагает видео-инструкции для каждого упражнения</li>
+                </ul>
+              </div>
+              <div class="story-block">
+                <h4>Выполнение тренировки</h4>
+                <p><i>Как пользователь, я хочу отслеживать выполнение упражнений во время тренировки, чтобы видеть прогресс и правильно выполнять технику.</i></p>
+                <ul class="list">
+                  <li>Пользователь может отмечать выполненные подходы и повторения</li>
+                  <li>Пользователь может добавлять рабочий вес</li>
+                  <li>Пользователь может просматривать видео-инструкции по технике</li>
+                  <li>Пользователь может пропустить упражнение или заменить его альтернативой</li>
+                  <li>Система сохраняет историю выполнения тренировок</li>
+                </ul>
+              </div>
+              <div class="story-block">
+                <h4>Отслеживание прогресса</h4>
+                <p><i>Как пользователь, я хочу видеть свой прогресс по тренировкам, чтобы мотивироваться и корректировать программу.</i></p>
+                <ul class="list">
+                  <li>Пользователь может просматривать статистику по тренировкам (количество, частота, прогресс в весах)</li>
+                  <li>Пользователь может видеть графики прогресса по упражнениям</li>
+                  <li>Пользователь может сравнивать текущие результаты с предыдущими периодами</li>
+                  <li>Система автоматически обновляет программу при достижении целей</li>
+                </ul>
+              </div>
+            </details>
+            <details>
+              <summary>Epic 2: Управление питанием</summary>
+              <div class="story-block">
+                <h4>Создание плана питания</h4>
+                <p><i>Как пользователь, я хочу получить персональный план питания на основе моих целей и предпочтений, чтобы правильно питаться.</i></p>
+                <ul class="list">
+                  <li>Пользователь может указать цели (похудение, поддержание, набор массы)</li>
+                  <li>Пользователь может указать калорийность и макронутриенты (белки, жиры, углеводы)</li>
+                  <li>Пользователь может выбрать тип питания (обычное, вегетарианское, кето, палео)</li>
+                  <li>Пользователь может указать аллергии и непереносимости</li>
+                  <li>Система генерирует план питания с рецептами и списком покупок</li>
+                  <li>Система предлагает заказать продукты через партнеров с кэшбэком</li>
+                </ul>
+              </div>
+              <div class="story-block">
+                <h4>Отслеживание питания</h4>
+                <p><i>Как пользователь, я хочу отслеживать свое питание, чтобы контролировать калории и макронутриенты.</i></p>
+                <ul class="list">
+                  <li>Пользователь может добавлять приемы пищи через поиск продуктов или сканирование штрих-кода</li>
+                  <li>Пользователь может создавать собственные блюда и рецепты</li>
+                  <li>Пользователь может видеть дневную статистику по калориям и макронутриентам</li>
+                  <li>Система показывает прогресс к дневной цели</li>
+                  <li>Пользователь может планировать питание на несколько дней вперед</li>
+                </ul>
+              </div>
+              <div class="story-block">
+                <h4>Заказ продуктов</h4>
+                <p><i>Как пользователь, я хочу заказать продукты для плана питания через партнеров банка, чтобы получить кэшбэк и сэкономить время.</i></p>
+                <ul class="list">
+                  <li>Система предлагает релевантные продукты из плана питания</li>
+                  <li>Пользователь может добавить продукты в корзину партнера</li>
+                  <li>Пользователь может оформить заказ с оплатой картой Т-Банка</li>
+                  <li>Пользователь получает кэшбэк до 10% за заказ продуктов</li>
+                </ul>
+              </div>
+            </details>
+            <details>
+              <summary>Epic 3: Статьи и знания о здоровье</summary>
+              <div class="story-block">
+                <h4>Чтение статей</h4>
+                <p><i>Как пользователь, я хочу читать полезные статьи о здоровье, тренировках и питании, чтобы получать экспертные знания.</i></p>
+                <ul class="list">
+                  <li>Пользователь может просматривать каталог статей по категориям (тренировки, питание, здоровье, мотивация)</li>
+                  <li>Пользователь может читать статьи с удобным форматированием</li>
+                  <li>Пользователь может сохранять статьи в избранное</li>
+                  <li>Пользователь может делиться статьями с друзьями</li>
+                  <li>Система рекомендует статьи на основе активности пользователя</li>
+                </ul>
+              </div>
+              <div class="story-block">
+                <h4>Персональные рекомендации</h4>
+                <p><i>Как пользователь, я хочу получать персональные рекомендации по статьям и контенту, чтобы получать релевантную информацию.</i></p>
+                <ul class="list">
+                  <li>Система анализирует цели и активность пользователя</li>
+                  <li>Система предлагает статьи, релевантные текущей программе тренировок</li>
+                  <li>Система предлагает рецепты, соответствующие плану питания</li>
+                  <li>Пользователь может настроить предпочтения по темам</li>
+                </ul>
+              </div>
+            </details>
+            <details>
+              <summary>Epic 4: Интеграция с сервисами и кэшбэк</summary>
+              <div class="story-block">
+                <h4>Покупка спортивных товаров</h4>
+                <p><i>Как пользователь, я хочу покупать спортивные товары и экипировку через партнеров банка, чтобы получить кэшбэк.</i></p>
+                <ul class="list">
+                  <li>Система предлагает релевантные товары на основе программы тренировок</li>
+                  <li>Пользователь может перейти в магазин партнера из приложения</li>
+                  <li>Пользователь получает кэшбэк до 10% за покупку картой Т-Банка</li>
+                  <li>Пользователь видит историю покупок и начисленного кэшбэка</li>
+                </ul>
+              </div>
+              <div class="story-block">
+                <h4>Бронирование услуг</h4>
+                <p><i>Как пользователь, я хочу бронировать услуги (зал, персональный тренер, массаж) через партнеров банка, чтобы получить кэшбэк.</i></p>
+                <ul class="list">
+                  <li>Система предлагает релевантные услуги на основе местоположения</li>
+                  <li>Пользователь может забронировать услугу с оплатой картой Т-Банка</li>
+                  <li>Пользователь получает кэшбэк до 10% за услугу</li>
+                  <li>Пользователь может оставить отзыв о сервисе</li>
+                </ul>
+              </div>
+              <div class="story-block">
+                <h4>Уведомления и напоминания</h4>
+                <p><i>Как пользователь, я хочу получать push-уведомления о тренировках, приемах пищи и полезных советах, чтобы не забывать о здоровом образе жизни.</i></p>
+                <ul class="list">
+                  <li>Пользователь получает напоминания о запланированных тренировках</li>
+                  <li>Пользователь получает напоминания о приемах пищи</li>
+                  <li>Пользователь получает мотивационные сообщения и советы</li>
+                  <li>Пользователь может настроить частоту и типы уведомлений</li>
+                </ul>
+              </div>
+            </details>
+            <details>
+              <summary>Epic 5: Социальные функции</summary>
+              <div class="story-block">
+                <h4>Достижения и геймификация</h4>
+                <p><i>Как пользователь, я хочу получать достижения и бейджи за выполнение тренировок и соблюдение плана питания, чтобы мотивироваться.</i></p>
+                <ul class="list">
+                  <li>Система начисляет достижения за различные активности (первая тренировка, неделя подряд, 100 тренировок)</li>
+                  <li>Пользователь может просматривать свою коллекцию достижений</li>
+                  <li>Пользователь может делиться достижениями в социальных сетях</li>
+                  <li>Система показывает прогресс к следующим достижениям</li>
+                </ul>
+              </div>
+              <div class="story-block">
+                <h4>Совместные челленджи</h4>
+                <p><i>Как пользователь, я хочу участвовать в челленджах с друзьями, чтобы мотивироваться и соревноваться.</i></p>
+                <ul class="list">
+                  <li>Пользователь может создавать челленджи и приглашать друзей</li>
+                  <li>Пользователь может видеть прогресс участников челленджа</li>
+                  <li>Система определяет победителей по различным метрикам</li>
+                  <li>Победители получают дополнительные бонусы и кэшбэк</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section slide" id="process" data-slide-title="Процесс">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">05 / Процессы</div></div>
+          <h2>Бизнес‑процессы</h2>
+          
+          <div class="panel panel--wide" class="mb-24">
+            <h3>Участники процесса</h3>
+            <div class="grid grid--2">
+              <ul class="list">
+                <li><b>Пользователь</b> — клиент Т-Банка, использующий приложение Т-Спорт</li>
+                <li><b>Система Т-Спорт</b> — мобильное приложение и backend-система</li>
+              </ul>
+              <ul class="list">
+                <li><b>ИИ-алгоритм</b> — система генерации персональных программ</li>
+                <li><b>База данных</b> — хранилище программ, упражнений, истории тренировок</li>
+              </ul>
+            </div>
+          </div>
+          
+          <h3>Процесс создания и выполнения персональной программы тренировок</h3>
+          <p class="muted">Диаграмма отображает 4 участника процесса и 11 шагов от заполнения анкеты до начисления кэшбэка.</p>
+
+          <div class="bpmn-wrap">
+            <div class="mermaid">
+%%{init: {"theme": "dark", "themeVariables": {"primaryColor": "#1e2a3a", "primaryTextColor": "#e5e7eb", "primaryBorderColor": "#374151", "lineColor": "#6b7280", "secondaryColor": "#0d1117", "tertiaryColor": "#111827", "edgeLabelBackground": "#1e2a3a", "clusterBkg": "#0d1117"}}}%%
+flowchart LR
+  subgraph U ["👤 Пользователь"]
+    U1["1. Заполнение анкеты\n(цели, уровень,\nоборудование)"]
+    U5["5. Просмотр\nпрограммы\nи планирование"]
+    U7["7. Выполнение\nтренировки\n(20–60 мин)"]
+    U10["10. Мотивация\nи достижения"]
+  end
+
+  subgraph S ["⚙️ Система Т-Спорт"]
+    S2["2. Сбор данных\nпользователя"]
+    S4["4. Генерация\nпрограммы\n(4–8 нед)"]
+    S6["6. Push-уведомление\nза 24ч / 1ч"]
+    S8["8. Сохранение\nрезультатов"]
+    S9["9. Анализ\nпрогресса"]
+  end
+
+  subgraph AI ["🤖 ИИ-алгоритм"]
+    AI3["3. Анализ профиля\nML-модель"]
+  end
+
+  subgraph B ["🏦 Т-Банк"]
+    B11["11. Начисление\nкэшбэка"]
+  end
+
+  U1 --> S2 --> AI3 --> S4 --> U5
+  U5 --> S6 --> U7 --> S8 --> S9
+  S9 --> U10
+  S9 -->|"покупка\nпартнёра"| B11
+
+  style U  fill:#1a1a2e,stroke:#ffdd2d,color:#e5e7eb
+  style S  fill:#0a1628,stroke:#4ecdc4,color:#e5e7eb
+  style AI fill:#12102a,stroke:#a78bfa,color:#e5e7eb
+  style B  fill:#1a0d12,stroke:#ff6b6b,color:#e5e7eb
+  style U1  fill:#1e2a3a,stroke:#ffdd2d,color:#ffdd2d
+  style U5  fill:#1e2a3a,stroke:#ffdd2d,color:#ffdd2d
+  style U7  fill:#1e2a3a,stroke:#ffdd2d,color:#ffdd2d
+  style U10 fill:#1e2a3a,stroke:#ffdd2d,color:#ffdd2d
+  style S2  fill:#0d1b2a,stroke:#4ecdc4,color:#4ecdc4
+  style S4  fill:#0d1b2a,stroke:#4ecdc4,color:#4ecdc4
+  style S6  fill:#0d1b2a,stroke:#4ecdc4,color:#4ecdc4
+  style S8  fill:#0d1b2a,stroke:#4ecdc4,color:#4ecdc4
+  style S9  fill:#0d1b2a,stroke:#4ecdc4,color:#4ecdc4
+  style AI3 fill:#1a1030,stroke:#a78bfa,color:#a78bfa
+  style B11 fill:#1a0810,stroke:#ff6b6b,color:#ff6b6b
+            </div>
+          </div>
+
+          <div class="timeline" class="mt-20">
+            <div class="timeline__item"><span class="timeline__n">1</span><div><b>Заполнение анкеты</b> (3–5 мин)<p class="muted">Цели, уровень подготовки, оборудование, предпочтения по расписанию.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">2</span><div><b>Сбор и анализ данных</b> (1–2 сек)<p class="muted">ИИ-алгоритм анализирует профиль, историю и прогрессию нагрузки.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">3</span><div><b>Генерация программы</b> (3–5 сек)<p class="muted">Программа 4–8 недель: упражнения, подходы, повторения, видео-инструкции.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">4</span><div><b>Просмотр и планирование</b> (5–10 мин)<p class="muted">Пользователь изучает программу, настраивает расписание. Система планирует уведомления.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">5</span><div><b>Уведомление о тренировке</b><p class="muted">Push за 24 часа, за 1 час и в момент начала. Можно открыть или перенести.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">6</span><div><b>Выполнение тренировки</b> (20–60 мин)<p class="muted">Подходы, повторения, вес, видео-инструкции, заметки.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">7</span><div><b>Сохранение результатов</b> (1–2 сек)<p class="muted">Дата, время, упражнения, подходы, веса, длительность, заметки.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">8</span><div><b>Анализ прогресса</b> (2–3 сек)<p class="muted">Выполнение программы, прогресс в весах и повторениях, частота тренировок.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">9</span><div><b>Корректировка программы</b><p class="muted">Автоматически при достижении целей или вручную пользователем.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">10</span><div><b>Мотивация и достижения</b><p class="muted">Начисление бейджей, прогресс к следующим целям, мотивационные сообщения.</p></div></div>
+            <div class="timeline__item"><span class="timeline__n">11</span><div><b>Начисление кэшбэка</b> (Т-Банк)<p class="muted">При покупке у партнёра — подтверждение оплаты, зачисление кэшбэка, уведомление.</p></div></div>
+          </div>
+          <div class="panel panel--wide" class="mt-24">
+            <h3>Жизненный цикл программы тренировок</h3>
+            <div class="grid grid--2">
+              <div>
+                <h4>Статусы программы:</h4>
+                <ul class="list">
+                  <li><b>Черновик</b> — создана, но не активирована</li>
+                  <li><b>Активна</b> — пользователь выполняет программу</li>
+                  <li><b>Приостановлена</b> — временно не выполняется</li>
+                  <li><b>Завершена</b> — программа выполнена или заменена</li>
+                  <li><b>Архив</b> — старые программы</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Автоматические переходы:</h4>
+                <ul class="list">
+                  <li>Программа активируется при первой выполненной тренировке</li>
+                  <li>Программа обновляется при достижении целей</li>
+                  <li>Программа переходит в архив через 90 дней после завершения</li>
+                </ul>
+                <h4>Ограничения:</h4>
+                <ul class="list">
+                  <li>Одновременно активна только одна программа</li>
+                  <li>Изменение возможно только после завершения цикла (4-8 недель)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel panel--wide" class="mt-16">
+            <h3>Процесс заказа продуктов с кэшбэком</h3>
+            <div class="timeline">
+              <div class="timeline__item">
+                <span class="timeline__n">1</span>
+                <div>
+                  <b>Просмотр плана питания</b>
+                  <p class="muted">Пользователь открывает план на день/неделю. Система показывает список продуктов и предлагает релевантных партнеров с кэшбэком.</p>
+                </div>
+              </div>
+              <div class="timeline__item">
+                <span class="timeline__n">2</span>
+                <div>
+                  <b>Выбор продуктов и партнера</b>
+                  <p class="muted">Пользователь просматривает предложения от партнеров, видит размер кэшбэка (до 10%), выбирает партнера и добавляет продукты в корзину.</p>
+                </div>
+              </div>
+              <div class="timeline__item">
+                <span class="timeline__n">3</span>
+                <div>
+                  <b>Оформление заказа</b>
+                  <p class="muted">Пользователь переходит в приложение/сайт партнера, завершает оформление заказа и оплачивает картой Т-Банка.</p>
+                </div>
+              </div>
+              <div class="timeline__item">
+                <span class="timeline__n">4</span>
+                <div>
+                  <b>Начисление кэшбэка</b>
+                  <p class="muted">Система получает подтверждение оплаты, начисляет кэшбэк на счет пользователя, отправляет уведомление и обновляет статистику выгоды.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel panel--wide" class="mt-24">
+            <h3>Точки принятия решений</h3>
+            <ol class="list">
+              <li><b>После заполнения анкеты:</b> Система решает, какую программу генерировать</li>
+              <li><b>При получении уведомления:</b> Пользователь решает, выполнять тренировку сейчас или перенести</li>
+              <li><b>Во время тренировки:</b> Пользователь решает, пропустить упражнение или заменить его</li>
+              <li><b>После анализа прогресса:</b> Система решает, нужна ли корректировка программы</li>
+              <li><b>При достижении целей:</b> Система решает, какую новую программу предложить</li>
+            </ol>
+          </div>
+          
+          <div class="panel panel--wide" class="mt-16">
+            <h3>Исключения и обработка ошибок</h3>
+            <ul class="list">
+              <li><b>Ошибка при генерации программы:</b> Система предлагает готовые программы-шаблоны</li>
+              <li><b>Пользователь не выполнил тренировку:</b> Система предлагает перенести на другой день</li>
+              <li><b>Проблемы с сохранением данных:</b> Система повторяет попытку сохранения</li>
+              <li><b>Отсутствие интернета:</b> Данные сохраняются локально и синхронизируются при подключении</li>
+            </ul>
+          </div>
+          
+          <div class="panel panel--wide" class="mt-16">
+            <h3>Метрики процесса</h3>
+            <ul class="list">
+              <li><b>Время от регистрации до первой тренировки:</b> ≤ 5 минут</li>
+              <li><b>Процент завершенных тренировок:</b> ≥ 70%</li>
+              <li><b>Время выполнения тренировки:</b> 20-60 минут</li>
+              <li><b>Частота тренировок:</b> 3-5 раз в неделю (в зависимости от программы)</li>
+              <li><b>Процент пользователей, завершивших программу:</b> ≥ 40%</li>
+            </ul>
+          </div>
+
+          <div class="callout">
+            Подробное описание точек принятия решений и обработки ошибок — в разделах выше. При необходимости полная BPMN-диаграмма экспортируется через кнопку «Скачать PDF».
+          </div>
+        </div>
+      </section>
+
+      <section class="section slide" id="reqs" data-slide-title="Требования">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">06 / Требования</div></div>
+          <h2>Функциональные и нефункциональные требования</h2>
+          
+          <div class="accordion" data-accordion>
+            <details open>
+              <summary>Функциональные требования (FR)</summary>
+              <div class="req-group">
+                <h4>FR1: Управление профилем пользователя</h4>
+                <ul class="list">
+                  <li>FR1.1: Регистрация и авторизация через приложение Т-Банка</li>
+                  <li>FR1.2: Заполнение анкеты с целями, уровнем подготовки, предпочтениями</li>
+                  <li>FR1.3: Редактирование профиля и целей</li>
+                  <li>FR1.4: Синхронизация данных с экосистемой Т</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>FR2: Программы тренировок</h4>
+                <ul class="list">
+                  <li>FR2.1: Генерация персональной программы тренировок</li>
+                  <li>FR2.2: Просмотр программы с упражнениями, подходами, повторениями</li>
+                  <li>FR2.3: Выполнение тренировки с отслеживанием прогресса</li>
+                  <li>FR2.4: Просмотр видео-инструкций по упражнениям</li>
+                  <li>FR2.5: История выполненных тренировок</li>
+                  <li>FR2.6: Статистика и графики прогресса</li>
+                  <li>FR2.7: Автоматическая корректировка программы</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>FR3: Планы питания</h4>
+                <ul class="list">
+                  <li>FR3.1: Генерация персонального плана питания</li>
+                  <li>FR3.2: Просмотр плана питания с рецептами</li>
+                  <li>FR3.3: Отслеживание приемов пищи</li>
+                  <li>FR3.4: Поиск продуктов и сканирование штрих-кодов</li>
+                  <li>FR3.5: Подсчет калорий и макронутриентов</li>
+                  <li>FR3.6: История питания и статистика</li>
+                  <li>FR3.7: Генерация списка покупок</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>FR4: Статьи и контент</h4>
+                <ul class="list">
+                  <li>FR4.1: Каталог статей по категориям</li>
+                  <li>FR4.2: Чтение статей с форматированием</li>
+                  <li>FR4.3: Поиск статей по ключевым словам</li>
+                  <li>FR4.4: Сохранение статей в избранное</li>
+                  <li>FR4.5: Персональные рекомендации контента</li>
+                  <li>FR4.6: Делиться статьями в социальных сетях</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>FR5: Интеграция с партнерами</h4>
+                <ul class="list">
+                  <li>FR5.1: Каталог партнеров (магазины, залы, услуги)</li>
+                  <li>FR5.2: Переход к партнерам из приложения</li>
+                  <li>FR5.3: Отслеживание покупок и начисление кэшбэка</li>
+                  <li>FR5.4: История покупок и кэшбэка</li>
+                  <li>FR5.5: Рейтинг и отзывы партнеров</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>FR6: Уведомления</h4>
+                <ul class="list">
+                  <li>FR6.1: Push-уведомления о тренировках</li>
+                  <li>FR6.2: Напоминания о приемах пищи</li>
+                  <li>FR6.3: Мотивационные сообщения</li>
+                  <li>FR6.4: Уведомления о начислении кэшбэка</li>
+                  <li>FR6.5: Настройка частоты и типов уведомлений</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>FR7: Геймификация</h4>
+                <ul class="list">
+                  <li>FR7.1: Система достижений и бейджей</li>
+                  <li>FR7.2: Прогресс-бары и визуализация целей</li>
+                  <li>FR7.3: Совместные челленджи с друзьями</li>
+                  <li>FR7.4: Рейтинги и лидерборды</li>
+                </ul>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Нефункциональные требования (NFR)</summary>
+              <div class="req-group">
+                <h4>NFR1: Производительность</h4>
+                <ul class="list">
+                  <li>NFR1.1: Время загрузки приложения не более 2 секунд</li>
+                  <li>NFR1.2: Время генерации программы тренировок не более 5 секунд</li>
+                  <li>NFR1.3: Поддержка до 10,000 одновременных пользователей</li>
+                  <li>NFR1.4: Оптимизация для работы на слабых устройствах</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>NFR2: Надежность</h4>
+                <ul class="list">
+                  <li>NFR2.1: Доступность системы 99.5% времени</li>
+                  <li>NFR2.2: Автоматическое сохранение данных каждые 30 секунд</li>
+                  <li>NFR2.3: Резервное копирование данных ежедневно</li>
+                  <li>NFR2.4: Восстановление данных при сбоях</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>NFR3: Безопасность</h4>
+                <ul class="list">
+                  <li>NFR3.1: Шифрование персональных данных пользователей</li>
+                  <li>NFR3.2: Аутентификация через OAuth 2.0</li>
+                  <li>NFR3.3: Соответствие требованиям ФЗ-152 "О персональных данных"</li>
+                  <li>NFR3.4: Защита от несанкционированного доступа</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>NFR4: Удобство использования</h4>
+                <ul class="list">
+                  <li>NFR4.1: Интуитивный интерфейс, понятный без обучения</li>
+                  <li>NFR4.2: Поддержка темной темы</li>
+                  <li>NFR4.3: Адаптация под разные размеры экранов</li>
+                  <li>NFR4.4: Поддержка жестов и быстрых действий</li>
+                  <li>NFR4.5: Доступность для людей с ограниченными возможностями (WCAG 2.1 AA)</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>NFR5: Совместимость</h4>
+                <ul class="list">
+                  <li>NFR5.1: Поддержка iOS 14+ и Android 8+</li>
+                  <li>NFR5.2: Интеграция с приложением Т-Банка</li>
+                  <li>NFR5.3: Интеграция с партнерскими API</li>
+                  <li>NFR5.4: Синхронизация данных между устройствами</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>NFR6: Масштабируемость</h4>
+                <ul class="list">
+                  <li>NFR6.1: Архитектура, поддерживающая рост до 1 млн пользователей</li>
+                  <li>NFR6.2: Горизонтальное масштабирование серверов</li>
+                  <li>NFR6.3: Оптимизация использования ресурсов</li>
+                </ul>
+              </div>
+              <div class="req-group">
+                <h4>NFR7: Поддерживаемость</h4>
+                <ul class="list">
+                  <li>NFR7.1: Логирование всех критических операций</li>
+                  <li>NFR7.2: Мониторинг производительности и ошибок</li>
+                  <li>NFR7.3: Документация API и кода</li>
+                  <li>NFR7.4: Возможность обновления без перезапуска приложения</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section slide" id="kpi" data-slide-title="KPI">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">07 / KPI</div></div>
+          <h2>KPI и метрики проекта</h2>
+          
+          <div class="accordion" data-accordion>
+            <details open>
+              <summary>Продуктовая вовлеченность</summary>
+              <div class="kpi-grid">
+                <div class="metric">
+                  <div class="metric__title">Adoption Rate</div>
+                  <div class="metric__value">15%</div>
+                  <div class="metric__hint">доля пользователей Т-Банка, установивших Т-Спорт (от MAU Т-Банка в первый год)</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">DAU/MAU Т-Спорт</div>
+                  <div class="metric__value">0.3</div>
+                  <div class="metric__hint">активность внутри приложения (30% месячных пользователей активны ежедневно)</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Workout Completion Rate</div>
+                  <div class="metric__value">70%</div>
+                  <div class="metric__hint">процент завершенных тренировок (завершенные / начатые)</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Nutrition Tracking Rate</div>
+                  <div class="metric__value">60%</div>
+                  <div class="metric__hint">процент дней с отслеживанием питания</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Content Engagement Rate</div>
+                  <div class="metric__value">40%</div>
+                  <div class="metric__hint">пользователи, читающие минимум 1 статью в неделю</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Retention Rate</div>
+                  <div class="metric__value">Day 7: 40%<br>Day 30: 20%</div>
+                  <div class="metric__hint">удержание пользователей (вернувшиеся через N дней / новые)</div>
+                </div>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Монетизация и выручка</summary>
+              <div class="kpi-grid">
+                <div class="metric">
+                  <div class="metric__title">Service Conversion Rate</div>
+                  <div class="metric__value">25%</div>
+                  <div class="metric__hint">процент активных пользователей, совершивших покупку в месяц</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Average Order Value (AOV)</div>
+                  <div class="metric__value">3,000 ₽</div>
+                  <div class="metric__hint">средний чек покупок через приложение</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Revenue per Active User (RPAU)</div>
+                  <div class="metric__value">750 ₽/мес</div>
+                  <div class="metric__hint">выручка на активного пользователя</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Cashback Utilization Rate</div>
+                  <div class="metric__value">80%</div>
+                  <div class="metric__hint">процент покупок с использованием кэшбэка</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Partner Commission Rate</div>
+                  <div class="metric__value">15-20%</div>
+                  <div class="metric__hint">комиссия от партнеров от суммы транзакций</div>
+                </div>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Unit-экономика (примерный расчет)</summary>
+              <div class="panel panel--wide">
+                <h4>Предположения:</h4>
+                <ul class="list">
+                  <li>MAU Т-экосистемы = 33,5 млн</li>
+                  <li>Adoption Rate = 15% → 5,025 млн пользователей Т-Спорт</li>
+                  <li>DAU/MAU = 0.3 → 1,507 млн DAU</li>
+                  <li>Service Conversion Rate = 25% → 1,256 млн покупок в месяц</li>
+                  <li>Average Order Value = 3,000 ₽</li>
+                  <li>Partner Commission = 18%</li>
+                </ul>
+                <h4>Расчет:</h4>
+                <div class="grid grid--3" class="mt-12">
+                  <div class="metric">
+                    <div class="metric__title">Оборот партнеров</div>
+                    <div class="metric__value">3,768 млрд ₽/мес</div>
+                    <div class="metric__hint">1,256 млн × 3,000 ₽</div>
+                  </div>
+                  <div class="metric">
+                    <div class="metric__title">Выручка банка</div>
+                    <div class="metric__value">678 млн ₽/мес</div>
+                    <div class="metric__hint">комиссия 18%</div>
+                  </div>
+                  <div class="metric">
+                    <div class="metric__title">Выручка на пользователя</div>
+                    <div class="metric__value">135 ₽/мес</div>
+                    <div class="metric__hint">678 млн / 5,025 млн</div>
+                  </div>
+                </div>
+                <p class="muted" class="mt-12"><i>Примечание: Это примерные расчеты. Реальные метрики будут уточнены после запуска MVP и анализа данных.</i></p>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Влияние на экосистему</summary>
+              <div class="kpi-grid">
+                <div class="metric">
+                  <div class="metric__title">MAU Т-Банка</div>
+                  <div class="metric__value">+5%</div>
+                  <div class="metric__hint">рост за счет Т-Спорт</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Churn Reduction</div>
+                  <div class="metric__value">-2%</div>
+                  <div class="metric__hint">снижение оттока пользователей</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">CLV Uplift</div>
+                  <div class="metric__value">+30%</div>
+                  <div class="metric__hint">рост Customer Lifetime Value</div>
+                </div>
+                <div class="metric">
+                  <div class="metric__title">Share of Wallet</div>
+                  <div class="metric__value">+10%</div>
+                  <div class="metric__hint">доля трат в спортивных категориях через банк</div>
+                </div>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Контр-метрики и прокси-метрики</summary>
+              <div class="grid grid--2">
+                <div>
+                  <h4>Контр-метрики:</h4>
+                  <ul class="list">
+                    <li><b>Support Tickets Volume</b>: не более 2% активных пользователей</li>
+                    <li><b>User Satisfaction (NPS/CSAT)</b>: NPS ≥ 50, CSAT ≥ 4.5/5</li>
+                    <li><b>App Crash Rate</b>: не более 0.1% сессий</li>
+                    <li><b>Time to First Value</b>: первая программа за 3 минуты</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Прокси-метрики:</h4>
+                  <ul class="list">
+                    <li><b>Notification CTR</b>: ≥ 15%</li>
+                    <li><b>Funnel Drop-off</b>: конверсия регистрация → первая тренировка ≥ 60%</li>
+                    <li><b>Program Completion Rate</b>: 40% пользователей завершают программу</li>
+                    <li><b>Feature Discovery Rate</b>: 70% используют минимум 3 функции</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section slide" id="roadmap" data-slide-title="Roadmap">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">08 / Roadmap</div></div>
+          <h2>Roadmap</h2>
+          <p class="muted">Нажмите на фазу, чтобы увидеть детали. Общий горизонт — 24 месяца от старта.</p>
+
+          <div class="roadmap-visual">
+
+            <!-- Timeline track with 8 phase dots -->
+            <div class="roadmap-track" id="rmTrack">
+
+              <!-- Phase 1 -->
+              <div class="rm-phase rm-phase--mvp" data-phase="1">
+                <div class="rm-quarter">Q1 2025</div>
+                <div class="rm-dot">1</div>
+                <div class="rm-name">Базовый MVP</div>
+                <div class="rm-duration">3 мес</div>
+                <div class="rm-tag rm-tag--mvp">MVP</div>
+              </div>
+
+              <!-- Phase 2 -->
+              <div class="rm-phase rm-phase--mvp" data-phase="2">
+                <div class="rm-quarter">Q2 2025</div>
+                <div class="rm-dot">2</div>
+                <div class="rm-name">Улучшения MVP</div>
+                <div class="rm-duration">2 мес</div>
+                <div class="rm-tag rm-tag--mvp">MVP</div>
+              </div>
+
+              <!-- Phase 3 -->
+              <div class="rm-phase" data-phase="3">
+                <div class="rm-quarter">Q3 2025</div>
+                <div class="rm-dot">3</div>
+                <div class="rm-name">ИИ и персонализация</div>
+                <div class="rm-duration">4 мес</div>
+                <div class="rm-tag rm-tag--advanced">Advanced</div>
+              </div>
+
+              <!-- Phase 4 -->
+              <div class="rm-phase" data-phase="4">
+                <div class="rm-quarter">Q4 2025</div>
+                <div class="rm-dot">4</div>
+                <div class="rm-name">Социальные функции</div>
+                <div class="rm-duration">3 мес</div>
+                <div class="rm-tag rm-tag--advanced">Advanced</div>
+              </div>
+
+              <!-- Phase 5 -->
+              <div class="rm-phase" data-phase="5">
+                <div class="rm-quarter">Q1 2026</div>
+                <div class="rm-dot">5</div>
+                <div class="rm-name">B2B и корпорации</div>
+                <div class="rm-duration">3 мес</div>
+                <div class="rm-tag rm-tag--advanced">Advanced</div>
+              </div>
+
+              <!-- Phase 6 -->
+              <div class="rm-phase" data-phase="6">
+                <div class="rm-quarter">Q2 2026</div>
+                <div class="rm-dot">6</div>
+                <div class="rm-name">Расширение контента</div>
+                <div class="rm-duration">2 мес</div>
+                <div class="rm-tag rm-tag--post">Post-MVP</div>
+              </div>
+
+              <!-- Phase 7 -->
+              <div class="rm-phase" data-phase="7">
+                <div class="rm-quarter">Q3 2026</div>
+                <div class="rm-dot">7</div>
+                <div class="rm-name">Медицинские интеграции</div>
+                <div class="rm-duration">3 мес</div>
+                <div class="rm-tag rm-tag--post">Post-MVP</div>
+              </div>
+
+              <!-- Phase 8 -->
+              <div class="rm-phase" data-phase="8">
+                <div class="rm-quarter">Q4 2026</div>
+                <div class="rm-dot">8</div>
+                <div class="rm-name">Мультиплатформенность</div>
+                <div class="rm-duration">4 мес</div>
+                <div class="rm-tag rm-tag--post">Post-MVP</div>
+              </div>
+
+            </div><!-- /roadmap-track -->
+
+            <!-- Detail cards row (shown on phase click) -->
+            <div class="rm-details-row" id="rmDetails"></div>
+
+          </div><!-- /roadmap-visual -->
+
+          <!-- Summary strip -->
+          <div class="rm-summary">
+            <div class="rm-summary-item">
+              <div class="rm-summary-icon">🚀</div>
+              <div>
+                <div class="rm-summary-val">5 мес</div>
+                <div class="rm-summary-lbl">MVP готов к запуску</div>
+              </div>
+            </div>
+            <div class="rm-summary-item">
+              <div class="rm-summary-icon">📅</div>
+              <div>
+                <div class="rm-summary-val">8 фаз</div>
+                <div class="rm-summary-lbl">последовательного развития</div>
+              </div>
+            </div>
+            <div class="rm-summary-item">
+              <div class="rm-summary-icon">🎯</div>
+              <div>
+                <div class="rm-summary-val">24 мес</div>
+                <div class="rm-summary-lbl">полный горизонт roadmap</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="callout" class="mt-16">
+            <i>После запуска MVP планируется Usability-тестирование и A/B-тесты для оптимизации UX/UI и повышения конверсий.</i>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section slide" id="risks" data-slide-title="Риски">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">09 / Риски</div></div>
+          <h2>Бизнес-риски и митигация</h2>
+          
+          <div class="accordion" data-accordion>
+            <details open>
+              <summary>Технические риски</summary>
+              <div class="risk-group">
+                <h4>Низкая производительность при генерации программ</h4>
+                <p><b>Вероятность:</b> Средняя | <b>Влияние:</b> Высокое</p>
+                <p><b>Митигация:</b> Оптимизация алгоритмов, использование кэширования, предварительная генерация популярных программ</p>
+              </div>
+              <div class="risk-group">
+                <h4>Проблемы с интеграцией партнеров</h4>
+                <p><b>Вероятность:</b> Средняя | <b>Влияние:</b> Высокое</p>
+                <p><b>Митигация:</b> Тщательное тестирование API, резервные варианты интеграции, мониторинг доступности партнеров</p>
+              </div>
+              <div class="risk-group">
+                <h4>Проблемы с синхронизацией данных</h4>
+                <p><b>Вероятность:</b> Низкая | <b>Влияние:</b> Среднее</p>
+                <p><b>Митигация:</b> Надежная архитектура данных, автоматическое резервное копирование, механизмы восстановления</p>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Продуктовые риски</summary>
+              <div class="risk-group">
+                <h4>Низкая адаптация пользователями</h4>
+                <p><b>Вероятность:</b> Средняя | <b>Влияние:</b> Критическое</p>
+                <p><b>Митигация:</b> Маркетинговая кампания, реферальная программа, интеграция в основное приложение Т-Банка, геймификация</p>
+              </div>
+              <div class="risk-group">
+                <h4>Недостаточная конверсия в покупки</h4>
+                <p><b>Вероятность:</b> Средняя | <b>Влияние:</b> Высокое</p>
+                <p><b>Митигация:</b> Улучшение UX воронки покупок, персонализация предложений, увеличение размера кэшбэка, A/B-тестирование</p>
+              </div>
+              <div class="risk-group">
+                <h4>Высокий отток пользователей (churn)</h4>
+                <p><b>Вероятность:</b> Средняя | <b>Влияние:</b> Высокое</p>
+                <p><b>Митигация:</b> Система напоминаний, мотивационные сообщения, персонализация контента, программы лояльности</p>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Бизнес-риски</summary>
+              <div class="risk-group">
+                <h4>Конкуренция с существующими приложениями</h4>
+                <p><b>Вероятность:</b> Высокая | <b>Влияние:</b> Среднее</p>
+                <p><b>Митигация:</b> Уникальное ценностное предложение (интеграция с банком, кэшбэк), фокус на персонализации, быстрое развитие функционала</p>
+              </div>
+              <div class="risk-group">
+                <h4>Изменение требований партнеров</h4>
+                <p><b>Вероятность:</b> Средняя | <b>Влияние:</b> Среднее</p>
+                <p><b>Митигация:</b> Долгосрочные договоры, диверсификация партнеров, гибкая архитектура интеграций</p>
+              </div>
+              <div class="risk-group">
+                <h4>Регуляторные изменения</h4>
+                <p><b>Вероятность:</b> Низкая | <b>Влияние:</b> Среднее</p>
+                <p><b>Митигация:</b> Мониторинг законодательства, соответствие требованиям с первого дня, юридическая экспертиза</p>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Операционные риски</summary>
+              <div class="risk-group">
+                <h4>Недостаточная поддержка пользователей</h4>
+                <p><b>Вероятность:</b> Средняя | <b>Влияние:</b> Среднее</p>
+                <p><b>Митигация:</b> Обучение команды поддержки, база знаний, чат-бот для частых вопросов, эскалация сложных случаев</p>
+              </div>
+              <div class="risk-group">
+                <h4>Масштабирование инфраструктуры</h4>
+                <p><b>Вероятность:</b> Средняя | <b>Влияние:</b> Высокое</p>
+                <p><b>Митигация:</b> Облачная архитектура с автоматическим масштабированием, мониторинг нагрузки, планы масштабирования</p>
+              </div>
+            </details>
+          </div>
+          
+          <div class="panel panel--wide" class="mt-24">
+            <h3>Приоритизация рисков (RICE)</h3>
+            <p>Риски приоритизированы по методу RICE (Reach, Impact, Confidence, Effort):</p>
+            <ol class="list">
+              <li><b>Низкая адаптация пользователями</b> (наивысший приоритет)</li>
+              <li>Недостаточная конверсия в покупки</li>
+              <li>Высокий отток пользователей</li>
+              <li>Проблемы с интеграцией партнеров</li>
+              <li>Конкуренция с существующими приложениями</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+      
+      <section class="section slide" id="competitors" data-slide-title="Аналоги">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">10 / Аналоги</div></div>
+          <h2>Конкурентная матрица</h2>
+          <p class="muted">Сравнение Т-Спорта с ключевыми игроками рынка по 13 функциям в 4 категориях</p>
+
+          <div class="comp-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Функция</th>
+                  <th class="col-tsport">Т-Спорт</th>
+                  <th>Яндекс.Здоровье</th>
+                  <th>СберЗдоровье</th>
+                  <th>Nike Training</th>
+                  <th>MyFitnessPal</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="group-header"><td colspan="6">🏋️ Тренировки</td></tr>
+                <tr>
+                  <td>Персональные программы</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-no">✗</span></td>
+                </tr>
+                <tr>
+                  <td>Видео-инструкции</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                </tr>
+                <tr>
+                  <td>ИИ-персонализация</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-no">✗</span></td>
+                </tr>
+                <tr>
+                  <td>Трекер прогресса</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-yes">✓</span></td>
+                  <td><span class="val-part">◑</span></td>
+                </tr>
+
+                <tr class="group-header"><td colspan="6">🍽️ Питание</td></tr>
+                <tr>
+                  <td>Дневник питания (КБЖУ)</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-yes">✓</span></td>
+                </tr>
+                <tr>
+                  <td>Рецепты и планы питания</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-part">◑</span></td>
+                </tr>
+                <tr>
+                  <td>Сканирование штрих-кодов</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-yes">✓</span></td>
+                </tr>
+
+                <tr class="group-header"><td colspan="6">🏦 Экосистема и монетизация</td></tr>
+                <tr>
+                  <td>Интеграция с банком</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-no">✗</span></td>
+                </tr>
+                <tr>
+                  <td>Кэшбэк за активность</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-no">✗</span></td>
+                </tr>
+                <tr>
+                  <td>Заказ товаров / партнёры</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-part">◑</span></td>
+                </tr>
+
+                <tr class="group-header"><td colspan="6">📚 Контент и UX</td></tr>
+                <tr>
+                  <td>Экспертные статьи</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-yes">✓</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-part">◑</span></td>
+                  <td><span class="val-no">✗</span></td>
+                </tr>
+                <tr>
+                  <td>Офлайн-режим</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                </tr>
+                <tr>
+                  <td>Геймификация / достижения</td>
+                  <td class="col-tsport"><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-no">✗</span></td>
+                  <td><span class="val-yes">✓</span></td>
+                  <td><span class="val-no">✗</span></td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td>Итого (из 26 баллов)</td>
+                  <td class="col-tsport">26 / 26 (100%)</td>
+                  <td>5 / 26 (19%)</td>
+                  <td>9 / 26 (35%)</td>
+                  <td>12 / 26 (46%)</td>
+                  <td>9 / 26 (35%)</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+
+          <div class="comp-legend">
+            <span><span class="val-yes">✓</span> Полная поддержка</span>
+            <span><span class="val-part">◑</span> Частичная поддержка</span>
+            <span><span class="val-no">✗</span> Отсутствует</span>
+            <span style="color:var(--muted)">Источник: анализ открытых данных и App Store, январь 2026</span>
+          </div>
+
+          <div class="callout" class="mt-24">
+            <h4>Вывод:</h4>
+            <ul class="list">
+              <li>У существующих приложений есть сильные стороны в отдельных областях (тренировки, питание, здоровье)</li>
+              <li><b>Нет ни одного приложения</b>, которое объединяет все три направления с интеграцией в банковскую экосистему и кэшбэком</li>
+              <li>Т-Спорт покрывает <b>100% ключевых функций</b> — ближайший конкурент (Nike Training) только 46%</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      
+      <section class="section slide" id="journey" data-slide-title="User Journey">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">11 / User Journey</div></div>
+          <h2>Прототип и User Journey</h2>
+          
+          <div class="accordion" data-accordion>
+            <details open>
+              <summary>Сценарий 1: Первое использование приложения</summary>
+              <div class="journey-block">
+                <p><b>Триггер:</b> Пользователь видит рекламу Т-Спорт в приложении Т-Банка или получает push-уведомление</p>
+                <h4>Шаги:</h4>
+                <ol class="list">
+                  <li>Пользователь открывает Т-Спорт из приложения Т-Банка</li>
+                  <li>Онбординг: краткое объяснение возможностей приложения</li>
+                  <li>Заполнение анкеты: цели, уровень подготовки, предпочтения (3 минуты)</li>
+                  <li>Система генерирует персональную программу тренировок</li>
+                  <li>Пользователь просматривает программу и первую тренировку</li>
+                  <li>Система предлагает план питания на основе целей</li>
+                  <li>Пользователь получает первую статью с советами для начинающих</li>
+                </ol>
+                <p><b>Результат:</b> Пользователь получил ценность за 5 минут и готов начать использовать приложение</p>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Сценарий 2: Ежедневное использование</summary>
+              <div class="journey-block">
+                <p><b>Триггер:</b> Push-уведомление о запланированной тренировке</p>
+                <h4>Шаги:</h4>
+                <ol class="list">
+                  <li>Пользователь получает напоминание: "Тренировка через 1 час"</li>
+                  <li>Открывает приложение и просматривает план тренировки</li>
+                  <li>Начинает тренировку, просматривает видео-инструкции</li>
+                  <li>Отмечает выполненные подходы и повторения</li>
+                  <li>Завершает тренировку, видит статистику и прогресс</li>
+                  <li>Получает мотивационное сообщение и достижение</li>
+                  <li>Просматривает план питания на день</li>
+                  <li>Отслеживает завтрак и обед</li>
+                  <li>Вечером получает напоминание о ужине</li>
+                </ol>
+                <p><b>Результат:</b> Пользователь выполнил тренировку и отследил питание, получил мотивацию продолжать</p>
+              </div>
+            </details>
+            
+            <details>
+              <summary>Сценарий 3: Покупка через приложение</summary>
+              <div class="journey-block">
+                <p><b>Триггер:</b> Пользователь просматривает план питания и видит список необходимых продуктов</p>
+                <h4>Шаги:</h4>
+                <ol class="list">
+                  <li>Пользователь открывает план питания на неделю</li>
+                  <li>Видит список необходимых продуктов</li>
+                  <li>Система предлагает заказать продукты у партнера с кэшбэком 10%</li>
+                  <li>Пользователь нажимает "Заказать продукты"</li>
+                  <li>Переходит в приложение партнера с предзаполненной корзиной</li>
+                  <li>Завершает заказ и оплачивает картой Т-Банка</li>
+                  <li>Получает подтверждение заказа и информацию о кэшбэке</li>
+                  <li>Через день получает уведомление о начислении кэшбэка</li>
+                  <li>Видит обновленную статистику выгоды в приложении</li>
+                </ol>
+                <p><b>Результат:</b> Пользователь получил продукты для плана питания и кэшбэк, повысил лояльность к банку</p>
+              </div>
+            </details>
+          </div>
+          
+          <div class="panel panel--wide" class="mt-24">
+            <h3>Ключевые экраны прототипа</h3>
+            <div class="grid grid--2">
+              <div>
+                <h4>Главный экран:</h4>
+                <ul class="list">
+                  <li>Виджет с ближайшей тренировкой</li>
+                  <li>Прогресс по целям (калории, тренировки)</li>
+                  <li>Быстрые действия (начать тренировку, добавить прием пищи)</li>
+                  <li>Рекомендуемые статьи</li>
+                  <li>Статистика выгоды (кэшбэк за месяц)</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Экран тренировки:</h4>
+                <ul class="list">
+                  <li>Список упражнений с подходами и повторениями</li>
+                  <li>Видео-инструкция для текущего упражнения</li>
+                  <li>Кнопки для отметки выполнения</li>
+                  <li>Таймер отдыха между подходами</li>
+                  <li>Прогресс по тренировке</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Экран питания:</h4>
+                <ul class="list">
+                  <li>План питания на день с калориями и макронутриентами</li>
+                  <li>Прогресс к дневной цели</li>
+                  <li>Кнопка "Добавить прием пищи"</li>
+                  <li>Список покупок с возможностью заказать у партнеров</li>
+                  <li>История питания</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Экран статей:</h4>
+                <ul class="list">
+                  <li>Категории статей (тренировки, питание, здоровье, мотивация)</li>
+                  <li>Рекомендуемые статьи на основе активности</li>
+                  <li>Поиск по статьям</li>
+                  <li>Избранные статьи</li>
+                  <li>Возможность поделиться</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section class="section slide" id="story" data-slide-title="Пример">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">12 / Пример</div></div>
+          <h2>Пример использования: История Марии</h2>
+          
+          <div class="story-timeline">
+            <div class="story-item">
+              <div class="story-time">Утро понедельника, 7:00</div>
+              <p>Мария просыпается и открывает Т-Банк, чтобы проверить баланс. Она видит уведомление: "Новая функция Т-Спорт! Получи персональную программу тренировок и кэшбэк до 10%". Мария давно хотела начать заниматься спортом, но не знала с чего начать. Она нажимает на уведомление.</p>
+            </div>
+            
+            <div class="story-item">
+              <div class="story-time">7:05</div>
+              <p>Мария проходит быстрый онбординг и заполняет анкету:</p>
+              <ul class="list">
+                <li>Цель: похудение на 5 кг</li>
+                <li>Уровень: новичок</li>
+                <li>Оборудование: дома, без оборудования</li>
+                <li>Предпочтения: утренние тренировки, 3 раза в неделю</li>
+              </ul>
+            </div>
+            
+            <div class="story-item">
+              <div class="story-time">7:08</div>
+              <p>Система генерирует персональную программу тренировок на 8 недель. Мария видит первую тренировку: "Утренняя зарядка для начинающих, 20 минут". Она просматривает упражнения и видео-инструкции. Все понятно и доступно!</p>
+            </div>
+            
+            <div class="story-item">
+              <div class="story-time">7:10</div>
+              <p>Система предлагает план питания на основе цели похудения: 1500 ккал в день с рецептами блюд. Мария видит меню на день и список покупок. Система предлагает заказать продукты у партнера с кэшбэком 10%.</p>
+            </div>
+            
+            <div class="story-item">
+              <div class="story-time">Вечер понедельника, 19:00</div>
+              <p>Мария получает напоминание о тренировке на завтра. Она решает выполнить первую тренировку прямо сейчас. Открывает приложение, начинает тренировку, следует видео-инструкциям. Через 20 минут тренировка завершена! Мария видит статистику и получает достижение "Первая тренировка". Она чувствует мотивацию продолжать.</p>
+            </div>
+            
+            <div class="story-item">
+              <div class="story-time">Вторник, 8:00</div>
+              <p>Мария получает push-уведомление: "Время тренировки! Утренняя зарядка ждет тебя". Она выполняет тренировку перед работой. После тренировки просматривает план питания на день и заказывает продукты у партнера с кэшбэком.</p>
+            </div>
+            
+            <div class="story-item">
+              <div class="story-time">Четверг, вечер</div>
+              <p>Мария открывает Т-Спорт и видит свой прогресс:</p>
+              <ul class="list">
+                <li>Выполнено 3 тренировки из 3 запланированных</li>
+                <li>Отслежено питание 4 дня подряд</li>
+                <li>Получено кэшбэка: 450 ₽</li>
+                <li>Прочитано 5 статей о здоровье</li>
+                <li>Получено 3 достижения</li>
+              </ul>
+              <p>Мария думает: "Это именно то, что мне нужно! Все в одном месте: тренировки, питание, советы. И еще кэшбэк получаю. Зачем мне другие приложения?"</p>
+            </div>
+            
+            <div class="story-item">
+              <div class="story-time">Через месяц</div>
+              <p>Мария продолжает использовать Т-Спорт каждый день. Она выполнила 12 тренировок, отслеживает питание регулярно, похудела на 2 кг, получила кэшбэка 2,500 ₽ и прочитала 20 статей. Она рекомендует приложение подругам и участвует в челлендже с коллегами.</p>
+            </div>
+          </div>
+          
+          <div class="panel panel--accent" class="mt-24">
+            <h3>Результат для банка:</h3>
+            <ul class="list">
+              <li>Мария стала более активным пользователем Т-Банка</li>
+              <li>Увеличила траты через карту Т-Банка на 15,000 ₽/месяц</li>
+              <li>Получила положительный опыт и повысила лояльность</li>
+              <li>Стала амбассадором продукта</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section slide" id="conclusion" data-slide-title="Заключение">
+        <div class="section__inner">
+          <div class="section-label-row"><div class="section-label">13 / Заключение</div></div>
+          <h2>Заключение и следующие шаги</h2>
+          
+          <div class="panel panel--wide">
+            <h3>Ключевые выводы</h3>
+            <h4>Ценностное предложение:</h4>
+            <p>Т-Спорт объединяет программы тренировок, планы питания и экспертные статьи в едином приложении с интеграцией в экосистему Т-Банка и кэшбэком до 10%. Это создает уникальное предложение на рынке и повышает лояльность клиентов.</p>
+            
+            <h4>Бизнес-потенциал:</h4>
+            <ul class="list">
+              <li>Охват до 5 млн пользователей в первый год</li>
+              <li>Выручка от комиссий партнеров: до 678 млн ₽/месяц</li>
+              <li>Рост активности пользователей Т-Банка на 5%</li>
+              <li>Снижение оттока пользователей на 2%</li>
+              <li>Рост CLV на 30%</li>
+            </ul>
+            
+            <h4>Конкурентные преимущества:</h4>
+            <ul class="list">
+              <li>Интеграция в экосистему Т-Банка</li>
+              <li>Кэшбэк до 10% за покупки</li>
+              <li>Персонализация на основе ИИ</li>
+              <li>Единая платформа для всех аспектов здоровья</li>
+              <li>Бесплатный доступ к базовому функционалу</li>
+            </ul>
+          </div>
+          
+          <div class="panel panel--wide" class="mt-16">
+            <h3>Следующие шаги</h3>
+            <div class="grid grid--2">
+              <div>
+                <h4>Фаза подготовки (1 месяц):</h4>
+                <ol class="list">
+                  <li>Детальное техническое проектирование</li>
+                  <li>Формирование команды разработки</li>
+                  <li>Заключение договоров с ключевыми партнерами</li>
+                  <li>Подготовка контента (статьи, видео-инструкции)</li>
+                  <li>Дизайн интерфейса и прототипирование</li>
+                </ol>
+              </div>
+              <div>
+                <h4>Фаза разработки MVP (3 месяца):</h4>
+                <ol class="list">
+                  <li>Разработка базового функционала</li>
+                  <li>Интеграция с партнерами</li>
+                  <li>Тестирование и исправление ошибок</li>
+                  <li>Подготовка к запуску</li>
+                </ol>
+              </div>
+              <div>
+                <h4>Фаза запуска (1 месяц):</h4>
+                <ol class="list">
+                  <li>Запуск MVP для ограниченной аудитории (бета-тест)</li>
+                  <li>Сбор обратной связи</li>
+                  <li>Исправление критических проблем</li>
+                  <li>Масштабирование на всю аудиторию</li>
+                </ol>
+              </div>
+              <div>
+                <h4>Фаза развития (постоянно):</h4>
+                <ol class="list">
+                  <li>Мониторинг метрик и KPI</li>
+                  <li>Итеративное улучшение продукта</li>
+                  <li>Добавление новых функций по roadmap</li>
+                  <li>Расширение партнерской сети</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+          
+          <div class="callout" class="mt-24">
+            <h4>Контакты</h4>
+            <p>
+              Для вопросов и обсуждения проекта обращайтесь к CPO Т‑Спорт
+              <b>Костову Артёму</b> — Telegram:
+              <a href="https://t.me/artem_kostov" target="_blank" rel="noopener noreferrer">@artem_kostov</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__left">
+            <b>Т-Спорт</b> • Январь 2026 • версия 1.0
+          </div>
+          <div class="footer__right">
+            <a class="link" href="#pitch">Наверх</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
